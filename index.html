@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090910">
+  <meta name="description" content="ANIMEVERSE - Khám phá, đánh giá và so sánh thế giới anime.">
+  <title>ANIMEVERSE | Anime Review & Character Arena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="ANIMEVERSE trang chủ"><span class="brand-mark">A<span>✦</span></span><span>ANIME<span class="brand-accent">VERSE</span><small>THE ANIME COMMUNITY</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Mở menu">☰</button>
+    <nav class="nav" id="mainNav">
+      <a class="nav-link active" href="#home">Trang chủ</a><a class="nav-link" href="#reviews">Đánh giá</a><a class="nav-link" href="#ranking">Xếp hạng</a><a class="nav-link" href="#arena">Đấu trường nhân vật</a>
+    </nav>
+    <a class="header-cta" href="#write-review">＋ Viết đánh giá</a>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR GATEWAY TO ANIME</div>
+        <h1>Mỗi anime là<br>một <span class="gradient-text">vũ trụ.</span></h1>
+        <p>Khám phá những câu chuyện đáng nhớ, chia sẻ góc nhìn của bạn và tìm ra nhân vật xứng đáng đứng trên đỉnh.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#reviews">Khám phá anime <span>↗</span></a><a class="btn btn-ghost" href="#arena">Vào đấu trường <span>⚔</span></a></div>
+        <div class="hero-stats"><div><strong>01—∞</strong><span>Thế giới để khám phá</span></div><i></i><div><strong>10/10</strong><span>Thang điểm của bạn</span></div><i></i><div><strong>∞</strong><span>Góc nhìn khác biệt</span></div></div>
+      </div>
+      <div class="hero-art" aria-label="Minh họa anime"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-glow"></div><div class="hero-kanji">アニメ</div><div class="hero-monogram">A<span>V</span></div><div class="art-caption"><span>01 / THE INFINITE STORY</span><b>BEYOND THE FRAME.</b></div><div class="floating-tag tag-top">✦ STORY & WORLDBUILDING</div><div class="floating-tag tag-bottom">✧ CHARACTER ANALYSIS</div></div>
+    </section>
+
+    <section class="section-wrap section-block" id="reviews">
+      <div class="section-heading"><div><div class="eyebrow">CURATED FOR YOU</div><h2>Khám phá <span class="gradient-text">anime</span></h2><p>Những thế giới đáng để bạn dành thời gian.</p></div><div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm anime..." aria-label="Tìm anime"></div></div>
+      <div class="filter-row"><div class="chips" id="genreFilters"><button class="chip active" data-genre="all">Tất cả</button><button class="chip" data-genre="Action">Action</button><button class="chip" data-genre="Drama">Drama</button><button class="chip" data-genre="Psychological">Psychological</button><button class="chip" data-genre="Fantasy">Fantasy</button></div><span class="muted tiny" id="resultCount"></span></div>
+      <div class="anime-grid" id="animeGrid"></div>
+    </section>
+
+    <section class="section-wrap section-block" id="ranking">
+      <div class="section-heading"><div><div class="eyebrow">THE COMMUNITY SCORE</div><h2>Bảng xếp <span class="gradient-text">hạng</span></h2><p>Điểm trung bình từ đánh giá của cộng đồng trên thiết bị này.</p></div><span class="section-icon">↗</span></div>
+      <div class="ranking-panel"><div class="ranking-head"><span>#</span><span>ANIME</span><span>THỂ LOẠI</span><span>ĐIỂM</span></div><div id="rankingList"></div></div>
+    </section>
+
+    <section class="section-wrap section-block arena-section" id="arena">
+      <div class="section-heading"><div><div class="eyebrow">WHO OUTTHINKS WHOM?</div><h2>Đấu trường <span class="gradient-text">nhân vật</span></h2><p>Đặt hai bộ óc anime lên bàn cân. Bạn là người quyết định.</p></div><span class="arena-emblem">⚔</span></div>
+      <div class="arena-card">
+        <div class="fighter"><div class="fighter-avatar lelouch">ゼロ</div><label>01 / THE STRATEGIST</label><h3>Lelouch Lamperouge</h3><p>Code Geass</p></div>
+        <div class="versus"><span>VS</span><small>CHOOSE YOUR CHAMPION</small></div>
+        <div class="fighter"><div class="fighter-avatar light">月</div><label>02 / THE GOD COMPLEX</label><h3>Light Yagami</h3><p>Death Note</p></div>
+        <div class="compare-controls"><div class="criteria"><span>Chiến lược</span><span>Thao túng</span><span>Tư duy</span><span>Ứng biến</span></div><p>Ai có lợi thế tổng thể trong một cuộc đấu trí?</p><div class="vote-actions"><button class="btn btn-outline" data-vote="Lelouch">Lelouch thắng</button><button class="btn btn-outline" data-vote="Light">Light thắng</button></div><div class="vote-result" id="voteResult">Chưa có lượt bình chọn nào.</div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block review-section" id="write-review">
+      <div class="section-heading"><div><div class="eyebrow">YOUR VOICE MATTERS</div><h2>Viết <span class="gradient-text">đánh giá</span></h2><p>Chia sẻ cảm nhận của bạn. Một góc nhìn hay có thể mở ra cả vũ trụ.</p></div></div>
+      <form class="review-form" id="reviewForm">
+        <div class="form-row"><label>Tên của bạn<input name="author" required maxlength="30" placeholder="Ví dụ: AnimeSeeker"></label><label>Anime<select name="anime" id="reviewAnime" required></select></label></div>
+        <label>Điểm đánh giá <span class="rating-hint">Chọn từ 1 đến 10</span><div class="rating-picker" id="ratingPicker" role="group" aria-label="Chọn điểm đánh giá"></div><input type="hidden" name="rating" id="ratingValue" value="8"></label>
+        <label>Nhận xét<textarea name="body" required minlength="12" maxlength="600" rows="4" placeholder="Điều gì khiến anime này đáng nhớ? Hãy nói về cốt truyện, nhân vật, âm nhạc..."></textarea></label>
+        <button class="btn btn-primary" type="submit">Đăng đánh giá <span>↗</span></button><p class="form-note">Đánh giá được lưu trên trình duyệt hiện tại bằng LocalStorage.</p>
+      </form>
+      <div class="community-reviews"><div class="subheading"><h3>Góc nhìn cộng đồng</h3><span class="muted tiny" id="reviewCount"></span></div><div id="communityReviews"></div></div>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">A<span>✦</span></span><span>ANIME<span class="brand-accent">VERSE</span><small>THE ANIME COMMUNITY</small></span></a><p>Built for the stories that stay with us. <span>© 2026 ANIMEVERSE</span></p><a href="#home" class="back-top">Lên đầu trang ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
